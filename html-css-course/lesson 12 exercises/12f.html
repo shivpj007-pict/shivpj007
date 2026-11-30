@@ -1,0 +1,56 @@
+<div class="div-1">
+  <div class="home"><p>Home</p></div>
+  <div class="searchbar"><input type="text" placeholder="Search"></div>
+  <div class="download-button"><button>Download</button></div>
+</div>
+<style>
+  .div-1{
+    background-color: #7354AD;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .home{
+    width:80px;
+    margin-right: 30px;
+  }
+  p{
+    margin-left: 10px;
+    font-family: arial;
+    color: white;
+    font-weight: bold;
+  }
+  .searchbar{
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+  }
+  .download-button{
+    width: 90px;
+    margin-left: 20px;
+  }
+  button{
+    background-color: #7354AD;
+    border-width: 1px;
+    border-style: solid;
+    border-color: white;
+    color: white;
+    border-radius: 3px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    cursor: pointer;
+  }
+  input{
+    height: 30px;
+    border-radius: 15px;
+    border-width: 0px;
+    padding-left: 10px;
+    flex:1;
+  }
+  button:active{
+    background-color: #955bff;
+  }
+</style>

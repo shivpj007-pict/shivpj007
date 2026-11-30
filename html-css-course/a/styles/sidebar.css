@@ -1,0 +1,31 @@
+.sidebar{
+ position: fixed;
+ top: 55px;
+ left:0;
+ bottom: 0;
+ width: 72px;
+ background-color: white;
+ display: flex;
+ flex-direction: column;
+ /*justify-content: center;*/
+ /*align-items: center;*/
+}
+.div-sidebar{
+  width: 72px;
+  height: 74px;
+  display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ font-family: roboto;
+ font-size: 10px;
+ cursor: pointer;
+ padding-top: 6px;
+}
+.sidebar-img{
+  width: 24px;
+  margin-bottom: 7px;
+}
+.div-sidebar:hover{
+  background-color: rgb(220, 220, 220);
+}

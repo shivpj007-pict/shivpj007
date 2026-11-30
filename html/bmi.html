@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            BMI calculator
+        </title>
+    </head>
+    <body>
+      <script type="text/javascript">
+        var w,h,b,hm;
+        w=prompt("Enter weight in KG");
+        h=prompt("Enter height in Centimeters");
+        hm=(h/100);
+        b=w/(hm*hm);
+      alert("Your BMI is "+b);
+      switch(true){
+         case b < 18.5 :
+            alert("You are underweight.");
+            break;
+        case 18.5 <= b <= 24.9 :
+             alert("You are healthy");
+             break;
+        case 24.9 < b <= 29.9 :
+            alert("You are overweight");
+            break;
+         case b >= 30 :
+            alert("You are Obese");
+            break;
+        default:
+            alert("invalid");    
+      }
+       
+      
+      </script>
+    </body>
+</html>

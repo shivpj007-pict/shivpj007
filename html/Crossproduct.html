@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cross Product</title>
+    </head>
+    <body>
+        <h1>Cross Product</h1>
+        <form name="form">
+           Insert vector A = <input type="number" name="x1"> i + <input type="number" name="y1"> j + <input type="number" name="z1"> k<br>
+           Insert vector B = <input type="number" name="x2"> i + <input type="number" name="y2"> j + <input type="number" name="z2"> k<br>
+           <input type="button" value="A x B" onclick="crossproduct1()"><br>
+           <input type="button" value="A . B" onclick="dotproduct()">
+        </form>
+        <script>
+            function crossproduct1(){
+            var a,b,c,d,e,f;
+            a=parseInt(form.x1.value);
+            b=parseInt(form.y1.value);
+            c=parseInt(form.z1.value);
+            d=parseInt(form.x2.value);
+            e=parseInt(form.y2.value);
+            f=parseInt(form.z2.value);
+                var x,y,z;
+                x=(b*f-c*e);
+                y=(d*c-a*f);
+                z=(a*e-b*d);
+                document.write("A x B = ("+x+")i + ("+y+")j + ("+z+")k" )
+            }
+            function dotproduct(){
+            var a,b,c,d,e,f;
+            a=parseInt(form.x1.value);
+            b=parseInt(form.y1.value);
+            c=parseInt(form.z1.value);
+            d=parseInt(form.x2.value);
+            e=parseInt(form.y2.value);
+            f=parseInt(form.z2.value);
+                var x,y,z,w;
+                x=(a*d);
+                y=(b*e);
+                z=(c*f);
+                w=(x+y+z);
+                document.write("Value of A . B is "+w )
+            }
+        </script>
+    </body>
+</html>

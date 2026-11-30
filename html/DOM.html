@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <form>
+            <input type="button" value="Start" name="start" onclick="car.start()">
+            <input type="button" value="Stop" name="stop" onclick="car.stop()">
+        </form>
+        <script>
+            var car={
+                name:"Ferrari",
+                model:"SF_26",
+                color:"red",
+                start: function(){
+                    alert("Car engine started.");
+                },
+                stop: function(){
+                    alert("Car engine stopped.");
+                }
+
+            }
+            document.write(car.name +"<br>");
+        
+        </script>
+    </body>
+</html>

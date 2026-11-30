@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Heron's formula</title>
+    </head>
+    <body>
+        <form name="form">
+           Enter length of first side  <input type="number" name="A"><br>
+           Enter length of second side <input type="number" name="B"><br>
+           Enter length of third side  <input type="number" name="C"><br>
+             Area bounded <input type="submit" onClick="area()"><br>
+             Perimeter <input type="submit" onclick="perimeter()"><br>
+        </form>
+        <script>
+             
+            function area() {
+                var a,b,c,p,s,f,x;
+            a=parseInt(form.A.value);
+            b=parseInt(form.B.value);
+            c=parseInt(form.C.value);
+            p=(a+b+c);
+            s=p/2;
+            f=s*(s-a)*(s-b)*(s-c);
+            x=Math.sqrt(f);
+            document.write("Area of triangle is "+x+" square units");
+            }
+            function perimeter(){
+                var a,b,c,p;
+            a=parseInt(form.A.value);
+            b=parseInt(form.B.value);
+            c=parseInt(form.C.value);
+            p=(a+b+c);
+                    document.write("Perimeter of following triangle is "+p);
+            }
+        </script>
+    </body>
+</html>

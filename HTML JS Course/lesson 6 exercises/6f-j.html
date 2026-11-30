@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+  </head>
+  <body style="background-color: black;">
+    <script>
+      const randomNumber = Math.random();
+      let result = '';
+      const guess = 'Heads';
+      console.log(randomNumber);
+      result = randomNumber >= 0 && randomNumber <= 0.5 ? 'Heads' : 'Tails';
+      if(result === guess){
+        console.log('You win!');
+      }
+      else{
+        console.log("You lose!");
+      }
+    </script>
+  </body>
+</html>

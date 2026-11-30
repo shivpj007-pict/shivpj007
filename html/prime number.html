@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <h1>To find whether the number is prime number or not</h1>
+        <form name="frm1">
+            Enter the number
+            <input type="number" name="num"><br>
+            <input type="submit" name="sub" onclick="cal()">
+        </form>
+        <script>
+           function cal(){
+             var a,b,i;
+             var isprime=true;
+            a=parseInt(frm1.num.value);
+            b=(a-1);
+            for(i=2;i<=b;i++){
+               if(a%i==0){
+                isprime=false;
+                
+               }
+            }
+            if(isprime==false){
+            document.write(a+" is a composite number.")
+            }
+            else{
+                document.write(a+" is a prime number.");
+            }
+           }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,25 @@
+<script>
+function convertTemperrature(degrees,unit){
+  if(unit === 'C'){
+    convertToFahrenheit(degrees)
+  }
+  else if(unit ==='F'){
+    convertToCelsius(degrees)
+  }
+}
+
+
+  function convertToCelsius(fahrenheit){
+    let celsius = (fahrenheit - 32) * 5/9 ;
+     ;
+    return console.log(`${celsius}°C` );
+  }
+
+
+  function convertToFahrenheit(celsius){
+    let fahrenheit = (celsius * 9 / 5) + 32;
+     ;
+    return console.log(`${fahrenheit}°F` );
+  }
+  convertTemperrature(86,'C')
+</script>
